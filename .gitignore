@@ -1,0 +1,13 @@
+# Datos fiscales reales: nunca al repositorio
+*.real.xml
+/data/
+/uploads/
+api/test/fixtures/cfdi/real/
+
+# Entorno y build
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+coverage/
